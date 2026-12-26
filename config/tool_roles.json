@@ -1,0 +1,10 @@
+{
+ "_comment": "Maps tool families (as written by scripts/tools_used.py) to a display name and a role. role: source = brings the actual text to the AI; check = verifies the output; produce = builds the file. Unmapped tools are ignored. Add your own connectors and skills in a private copy and pass it with --tool-roles.",
+ "tools": [
+  {"match": ["WebSearch"], "name": "Web search", "role": "source"},
+  {"match": ["WebFetch", "agent:web-fetch"], "name": "Web page reader", "role": "source"},
+  {"match": ["cli:pdftotext"], "name": "PDF text extractor", "role": "source"},
+  {"match": ["mcp:claude-in-chrome", "mcp:Claude_Browser"], "name": "Browser control", "role": "source"},
+  {"match": ["cli:pandoc", "skill:docx", "skill:pptx", "skill:anthropic-skills:docx", "skill:anthropic-skills:pptx"], "name": "Document builders", "role": "produce"}
+ ]
+}

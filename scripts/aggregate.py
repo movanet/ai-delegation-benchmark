@@ -16,6 +16,7 @@ import json
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
+from toolmap import load_roles, tools_for_task
 from benchlib import CORRECTION_LABELS, ROOT, SUBSTANTIVE_LABELS, load_config, load_dir, validate, wilson
 
 MIN_N = 5
@@ -54,7 +55,13 @@ def band_for(m: Dict[str, Any], task: Dict[str, Any]) -> Tuple[str, str]:
     return "hand_over", "no rule for a stricter band fired"
 
 
-def compute(sessions: List[Dict[str, Any]], labels: List[Dict[str, Any]], cfg: Dict[str, Any]) -> Dict[str, Any]:
+def compute(
+    sessions: List[Dict[str, Any]],
+    labels: List[Dict[str, Any]],
+    cfg: Dict[str, Any],
+    used: Dict[str, Dict[str, int]] | None = None,
+    roles: List[Dict[str, Any]] | None = None,
+) -> Dict[str, Any]:
     by_id = {s["id"]: s for s in sessions}
     legal = [r for r in labels if r["legal"]]
     per_task: Dict[str, Dict[str, Any]] = {}
@@ -89,6 +96,8 @@ def compute(sessions: List[Dict[str, Any]], labels: List[Dict[str, Any]], cfg: D
             "critical_rate": round(critical / n, 2) if n else 0.0,
         }
         m["band"], m["band_reason"] = band_for(m, task)
+        if used is not None and n >= MIN_N:
+            m.update(tools_for_task([r["id"] for r in inst], used, roles or []))
         per_task[code] = {"name": task["name"], "checkability": task["checkability"], "stakes": task["stakes"], **m}
 
     kept = [by_id[r["id"]] for r in legal]
@@ -101,6 +110,7 @@ def compute(sessions: List[Dict[str, Any]], labels: List[Dict[str, Any]], cfg: D
         "last_session": max((s["date"] for s in kept), default=None),
         "models": dict(collections.Counter(s["model"] for s in kept).most_common()),
         "label_totals": dict(collections.Counter(e["label"] for e in all_events).most_common()),
+        "tools_measured": used is not None,
         "tasks": per_task,
     }
 
@@ -135,8 +145,18 @@ def render(res: Dict[str, Any]) -> str:
         "Models that did the work: " + ", ".join(f"`{k}` {v}" for k, v in res["models"].items()) + ".",
         "",
         "Read with METHOD.md section 9. The logs hold only the errors the practitioner caught; "
-        "checkability and stakes are declared, not measured.",
+        "checkability and stakes are declared, not measured. A session with no correction may be a "
+        "session where the practitioner trusted the output and did not check it (trust bias, 9.2).",
     ]
+    if res.get("tools_measured"):
+        lines += ["", "## Tools behind each band", "",
+                  "A band marked *with tools* was earned with the tools listed and does not carry over to a bare chat window. "
+                  "Share = sessions of that task in which the tool was called (session level, METHOD.md 10.3).", "",
+                  "| Task | Band | With tools | Tools (share of sessions) |", "|---|---|---|---|"]
+        for code, m in rows:
+            if "tools" in m:
+                listed = ", ".join(f"{t['name']} {t['share']:.0%}" for t in m["tools"]) or "none mapped"
+                lines.append(f"| {code} {m['name']} | {BAND_NAMES[m['band']]} | {'yes' if m['tool_dependent'] else 'no'} | {listed} |")
     return "\n".join(lines) + "\n"
 
 
@@ -147,6 +167,8 @@ def main() -> None:
     ap.add_argument("--out", required=True)
     ap.add_argument("--declared", help="JSON {task code: {checkability, stakes}} overriding the defaults")
     ap.add_argument("--labeller", default="unspecified", help="model id of the labeller, for the run card")
+    ap.add_argument("--tools", help="tools.json written by tools_used.py (module T)")
+    ap.add_argument("--tool-roles", help="your own tool map; default config/tool_roles.json")
     ap.add_argument("--date", default=datetime.date.today().isoformat())
     args = ap.parse_args()
 
@@ -162,7 +184,11 @@ def main() -> None:
     if problems:
         raise SystemExit("labels are not valid:\n  " + "\n  ".join(problems[:40]))
 
-    res = compute(sessions, labels, cfg)
+    used = None
+    if args.tools:
+        with open(args.tools, encoding="utf-8") as fh:
+            used = json.load(fh)
+    res = compute(sessions, labels, cfg, used, load_roles(args.tool_roles) if used is not None else None)
     res["run"] = {
         "date": args.date,
         "benchmark_version": (ROOT / "VERSION").read_text(encoding="utf-8").strip(),

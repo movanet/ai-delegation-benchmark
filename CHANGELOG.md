@@ -3,6 +3,16 @@
 Versioning follows `METHOD.md` section 13. Major: metrics, band rule or thresholds. Minor:
 taxonomy, label set or labeller prompt. Patch: fixes that do not change results.
 
+## 1.2.0 (2026-12-26)
+
+- Module T, tools: `scripts/tools_used.py` counts tool calls by name in the extracted
+  sessions; `aggregate.py --tools` names the tools behind each band and marks a task
+  "with tools" when a source or check tool was called in at least half of its sessions.
+  The band rule is unchanged; the mark is a condition on the band. Results stay comparable
+  with 1.1.0.
+- New limit, trust bias (METHOD.md section 9): a session with no correction may be one the
+  practitioner trusted and did not check. Stated in every report.
+
 ## 1.1.0 (2026-12-26)
 
 Changes after the first field run.

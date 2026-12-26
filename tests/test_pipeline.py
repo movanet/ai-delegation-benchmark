@@ -58,3 +58,14 @@ def test_statistics():
     assert 0.5 < lo < 0.8 < hi < 0.95
     assert cohen_kappa([("a", "a"), ("b", "b"), ("a", "a"), ("b", "b")]) == 1.0
     assert abs(cohen_kappa([("a", "a"), ("a", "b"), ("b", "a"), ("b", "b")])) < 1e-9
+
+
+def test_tools_mark_a_task():
+    from toolmap import tools_for_task
+    roles = [{"match": ["mcp:lawdb"], "name": "Law database", "role": "source"},
+             {"match": ["cli:pandoc"], "name": "Pandoc", "role": "produce"}]
+    used = {"a": {"mcp:lawdb": 3, "cli:pandoc": 1}, "b": {"mcp:lawdb": 1}, "c": {"cli:pandoc": 2}, "d": {}}
+    out = tools_for_task(["a", "b", "c", "d"], used, roles)
+    assert out["tool_dependent"] is True
+    assert [t["name"] for t in out["tools"]] == ["Law database", "Pandoc"]
+    assert tools_for_task(["c", "d", "a"], used, roles[1:])["tool_dependent"] is False

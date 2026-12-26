@@ -81,6 +81,12 @@ ratings (format: `{"T05": {"checkability": 1, "stakes": 3}}`).
 
 ### 5. Optional modules
 
+- **Tools (recommended).** Run `python scripts/tools_used.py --chunks <run>/chunks --out
+  <run>/tools.json`, copy `config/tool_roles.json` into the run folder, add the user's own
+  connectors and skills to it (ask which names they are willing to publish), then pass
+  `--tools <run>/tools.json --tool-roles <run>/tool_roles.json` to `aggregate.py`. The
+  report gains a table naming the tools behind each band. See `METHOD.md` section 10.
+
 - Document edits: when the practitioner can point to AI drafts and the versions they finally
   used, build a `pairs.csv` and run `scripts/editdist.py`. See `METHOD.md` section 10.
 - Fabrication probes: `METHOD.md` section 10.
@@ -112,4 +118,6 @@ task alongside any change in the model mix on the two run cards.
 | `scripts/quality.py` | Validation, agreement, audit sample and scoring. |
 | `scripts/aggregate.py` | Metrics, bands, `results.json`, `report.md`. |
 | `scripts/editdist.py` | Draft-to-final edit measurement. |
+| `scripts/tools_used.py`, `scripts/toolmap.py` | Tool use per session and per task (module T). |
+| `config/tool_roles.json` | Tool map: display name and role for each tool family. |
 | `examples/synthetic/` | Invented data for testing the pipeline. |

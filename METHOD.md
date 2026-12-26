@@ -1,6 +1,6 @@
 # Delegation Benchmark: method
 
-Version 1.1.0, 26 December 2026. Taxonomy 1.0. Labeller prompt 1.1.
+Version 1.2.0, 26 December 2026. Taxonomy 1.0. Labeller prompt 1.1.
 
 ## 1. What this measures
 
@@ -199,7 +199,18 @@ A run that has not passed 8.1 and 8.2 is labelled **provisional** wherever it is
    the numbers.
 8. **One practitioner.** Standards differ. A demanding editor produces more corrections from
    the same output.
-9. **Small samples.** Six months of one person's work gives tens of instances per task, not
+9. **Trust bias.** A session with no correction has two readings: the output was right, or
+   the practitioner trusted it and did not look. The log cannot tell them apart. The bias
+   grows with habit: the more a task has gone well, the less it is checked, and the cleaner
+   it looks. So a clean-run rate measures the absence of *caught* errors, and on a task the
+   practitioner is confident about it overstates quality. Treat high clean rates on routine
+   tasks as an upper bound. The remedy is outside the log: re-check a random sample of
+   uncorrected outputs against the source (the audit of section 8.2 can carry this), or run
+   Module P. Report the bias with every published result.
+10. **Tools.** The AI that did the work had tools: databases, search, checker skills. A band
+   says what can be delegated to that setup. Module T (section 10) names the tools; without
+   it a reader will assume a bare chat window and over-read the result.
+11. **Small samples.** Six months of one person's work gives tens of instances per task, not
    thousands. Read the intervals.
 
 ## 10. Optional modules
@@ -215,6 +226,21 @@ recalled, abstained or fabricated. The set is specific to a jurisdiction, so thi
 ships the protocol and not the questions: at least ten real provisions and five non-existent
 ones, each prompt ending with an explicit instruction to say so when unsure, the same set
 frozen and hashed across runs. Report the fabrication count for each model tested.
+
+**Module T, tools.** `scripts/tools_used.py` reads the logs of the extracted sessions and
+counts tool calls by name only (connector server, skill name, program name; never an
+argument or a result). A tool map (`config/tool_roles.json`, or your own copy passed with
+`--tool-roles`) gives each tool a display name and a role: *source* (brings the actual text
+to the AI), *check* (verifies the output) or *produce* (builds the file). `aggregate.py
+--tools` then reports, for each task with enough instances, every mapped tool called in at
+least a third of the task's sessions, with its share. A task is marked **with tools** when a
+source or check tool was called in at least half of its sessions. The mark does not change
+the band; it is a condition on it: the band was earned with those tools and does not carry
+over to a setup without them. Two limits. The share is counted per session, so in a session
+holding several tasks a tool is credited to all of them. And when every session used tools,
+as is usual for an agent setup, the run has no tool-free sessions to compare with: it shows
+what the AI did with tools, not how much the tools helped. Tool names can reveal private
+systems; map only the ones you are willing to publish.
 
 ## 11. Privacy
 

@@ -57,7 +57,7 @@ The data in `examples/synthetic/` is invented by a script. It contains no real s
 
 ## How it works, and what it cannot tell you
 
-`METHOD.md` is the full design. Three points matter most:
+`METHOD.md` is the full design. Five points matter most:
 
 1. **Measured, declared and derived figures are kept apart.** Correction counts are
    measured. How hard a task is to check and what an error would cost are declared by you on
@@ -65,7 +65,14 @@ The data in `examples/synthetic/` is invented by a script. It contains no real s
 2. **Logs hold only the errors you caught.** A task that is hard to check will show few
    corrections because its errors go unseen. The band rule therefore lets the declared
    ratings override a clean record.
-3. **The corrections are classified by a language model.** The method includes an agreement
+3. **A clean record can mean you stopped checking.** No correction has two readings: the
+   output was right, or you trusted it and did not look. The log cannot tell them apart, so
+   clean rates on tasks you are confident about are an upper bound.
+4. **The bands describe the AI with its tools.** A legal database, a citation checker or a
+   search tool is often why a task can be handed over at all. The tools module reads which
+   tools were called in each session, names them beside each band, and marks a band "with
+   tools" when it was earned that way. The band does not carry over to a bare chat window.
+5. **The corrections are classified by a language model.** The method includes an agreement
    check between two labelling passes and a hand audit by you, with thresholds a run must
    pass before its bands are treated as more than provisional.
 
@@ -84,7 +91,7 @@ the reference.
 
 ## Status
 
-Version 1.1.0, 26 December 2026. The thresholds of the band rule are conventions fixed for
+Version 1.2.0, 26 December 2026. The thresholds of the band rule are conventions fixed for
 comparability, not values calibrated against outcomes. Issues and adapters are welcome.
 
 Licence: MIT.
