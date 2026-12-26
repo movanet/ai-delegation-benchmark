@@ -1,4 +1,4 @@
-# Labeller prompt (v1.0)
+# Labeller prompt (v1.1)
 
 Give this prompt, unchanged, to each labelling subagent. Replace only the two paths.
 The wording is part of the benchmark: changing it changes the version (see CHANGELOG.md).
@@ -45,6 +45,17 @@ For every session decide:
    2 = material, the output had to be reworked;
    3 = critical, it would have misled a reader or caused harm had it gone out unnoticed.
 
+The test for a correction. Before using any label that starts with `C-`, ask: does this
+message point at something in the AI's earlier output and say or clearly imply that it is
+wrong, missing or not what was asked? Then ask: could the practitioner have sent the same
+message if the AI's output had been faultless? If the message could follow a faultless
+output, it is not a correction. Read `prev` to see what the AI had just done.
+
+The test for steering. Use `S` only when the message redirects work the AI has already
+produced: a different scope, emphasis, length, audience or approach. A message that simply
+moves on to the next step, asks for an additional thing, or answers the AI's question is
+left out.
+
 Rules for close calls:
 
 - One label per turn. If a turn has several complaints, label the most serious one, in this
@@ -54,6 +65,12 @@ Rules for close calls:
 - A preference the AI could not have known ("make it shorter", "use this title") is `S`.
   The same request after the AI was already told is `C-INST`.
 - When you cannot tell whether the AI was wrong, use `S`. Do not guess an error.
+- A request to translate, rewrite or expand a text is a new request. It is `C-LANG` only
+  when the message criticises the language the AI used ("too stiff", "this is not the legal
+  term", "reads like a machine").
+- A question that asks whether something was done ("have you fixed this?") is left out
+  unless it also states that the output is wrong.
+- Irritation alone is not an error. Label by what the message says is wrong, not by its tone.
 - Do not record praise, thanks, "continue", "yes", or a brand-new request.
 
 Write your answer to `{LABELS_PATH}` as one JSON list, one object per session, in the same

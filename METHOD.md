@@ -1,6 +1,6 @@
 # Delegation Benchmark: method
 
-Version 1.0.0, 26 December 2026. Taxonomy 1.0. Labeller prompt 1.0.
+Version 1.1.0, 26 December 2026. Taxonomy 1.0. Labeller prompt 1.1.
 
 ## 1. What this measures
 

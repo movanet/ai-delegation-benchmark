@@ -40,7 +40,7 @@ In Claude Code, ask:
 
 > Run the delegation benchmark for the last six months.
 
-The skill extracts the sessions, labels them with Haiku subagents, checks the labels, and
+The skill extracts the sessions, labels them with Sonnet subagents, checks the labels, and
 reports. It will ask you to judge a small random sample by hand; until you do, the result is
 marked provisional.
 
@@ -84,7 +84,7 @@ the reference.
 
 ## Status
 
-Version 1.0.0, 26 December 2026. The thresholds of the band rule are conventions fixed for
+Version 1.1.0, 26 December 2026. The thresholds of the band rule are conventions fixed for
 comparability, not values calibrated against outcomes. Issues and adapters are welcome.
 
 Licence: MIT.

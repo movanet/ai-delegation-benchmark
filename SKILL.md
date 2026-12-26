@@ -1,6 +1,6 @@
 ---
 name: ai-delegation-benchmark
-description: Benchmarks which legal-research tasks a practitioner can safely hand to an AI assistant, from their own Claude Code session logs. Counts the corrections the practitioner made per task type (factual, sourcing, language, instruction, form), classifies them with Haiku subagents, checks label quality, and derives a delegation band per task with a fixed, versioned rule. Use when asked to "run the delegation benchmark", "benchmark my AI use", "which tasks can I delegate to AI", "how many corrections did I make", "rerun the AI safety benchmark", or to refresh a delegation infographic or report. Produces a dated, versioned results.json and report.md that hold counts only.
+description: Benchmarks which legal-research tasks a practitioner can safely hand to an AI assistant, from their own Claude Code session logs. Counts the corrections the practitioner made per task type (factual, sourcing, language, instruction, form), classifies them with Sonnet subagents, checks label quality, and derives a delegation band per task with a fixed, versioned rule. Use when asked to "run the delegation benchmark", "benchmark my AI use", "which tasks can I delegate to AI", "how many corrections did I make", "rerun the AI safety benchmark", or to refresh a delegation infographic or report. Produces a dated, versioned results.json and report.md that hold counts only.
 ---
 
 # AI Delegation Benchmark
@@ -30,12 +30,15 @@ python scripts/extract_claude_code.py --since <YYYY-MM-DD> --out runs/<today>/ch
 It prints a manifest: sessions scanned, sessions kept, chunk count. If the logs do not reach
 back to the start date, say so in the report; the window is what the logs hold.
 
-### 2. Label with Haiku subagents
+### 2. Label with Sonnet subagents
 
-For each `chunkN.json`, start one subagent on the Haiku model with the prompt in
+For each `chunkN.json`, start one subagent on the Sonnet model with the prompt in
 `references/labeller-prompt.md`, filling in three absolute paths: the chunk, 
 `config/tasks.json`, and `runs/<today>/labels/labelsN.json`. Start them in parallel. Use the
 prompt unchanged: its wording is part of the benchmark version.
+
+A smaller model is cheaper but failed the agreement check in the first field run (it
+called too many messages corrections). If you use one, expect to fail step 3.
 
 Then validate:
 
@@ -70,7 +73,7 @@ yourself, and never describe a run as human-checked unless the practitioner scor
 ### 4. Aggregate
 
 ```bash
-python scripts/aggregate.py --chunks runs/<today>/chunks --labels runs/<today>/labels --out runs/<today> --labeller claude-haiku-5-5
+python scripts/aggregate.py --chunks runs/<today>/chunks --labels runs/<today>/labels --out runs/<today> --labeller claude-sonnet-5-6
 ```
 
 Add `--declared <file>` when the practitioner has given their own checkability and stakes

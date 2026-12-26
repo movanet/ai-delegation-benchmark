@@ -3,6 +3,21 @@
 Versioning follows `METHOD.md` section 13. Major: metrics, band rule or thresholds. Minor:
 taxonomy, label set or labeller prompt. Patch: fixes that do not change results.
 
+## 1.1.0 (2026-12-26)
+
+Changes after the first field run.
+
+- Labeller prompt 1.1: adds an explicit test for a correction (the message must point at
+  something wrong in the AI's output and could not have followed a faultless output), a
+  test for steering, and three close-call rules (rewrite requests, "have you done this"
+  questions, irritation without a stated error).
+- Default labeller is now a Sonnet-class model. In the first field run (60 sessions, 608
+  turns) a Haiku-class labeller under prompt 1.0 agreed poorly with a Sonnet second pass
+  (kappa 0.31 on correction against not, measured on 23 sessions) and called about twice
+  as many corrections. Two independent Sonnet passes under prompt 1.1 reached kappa 0.88.
+- `quality.py agreement` now accepts a second pass that covers only some of the chunks.
+- Runs labelled under prompt 1.0 are not comparable with runs under 1.1.
+
 ## 1.0.0 (2026-12-26)
 
 First release.
