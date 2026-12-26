@@ -1,0 +1,488 @@
+{
+ "legal_sessions": 77,
+ "labelled_sessions": 83,
+ "user_turns": 451,
+ "first_session": "2026-07-01",
+ "last_session": "2026-12-27",
+ "models": {
+  "model-a": 40,
+  "model-b": 37
+ },
+ "label_totals": {
+  "S": 64,
+  "C-INST": 19,
+  "C-FORM": 15,
+  "C-FACT": 13,
+  "C-SRC": 13,
+  "C-LANG": 7
+ },
+ "tasks": {
+  "T01": {
+   "name": "Transcribing meetings and interviews",
+   "checkability": 2,
+   "stakes": 2,
+   "n": 12,
+   "corrections": 1,
+   "by_label": {
+    "C-FACT": 0,
+    "C-SRC": 0,
+    "C-LANG": 1,
+    "C-INST": 0,
+    "C-FORM": 0
+   },
+   "steering": 11,
+   "corrections_per_instance": 0.08,
+   "substantive_per_instance": 0.0,
+   "substantive_share": 0.0,
+   "severity_load": 0.17,
+   "clean_rate": 0.92,
+   "clean_rate_ci90": [
+    0.7,
+    0.98
+   ],
+   "critical_rate": 0.0,
+   "band": "source_open",
+   "band_reason": "the answer lives in a source text"
+  },
+  "T02": {
+   "name": "Checking citations and footnotes",
+   "checkability": 1,
+   "stakes": 2,
+   "n": 9,
+   "corrections": 1,
+   "by_label": {
+    "C-FACT": 0,
+    "C-SRC": 0,
+    "C-LANG": 1,
+    "C-INST": 0,
+    "C-FORM": 0
+   },
+   "steering": 9,
+   "corrections_per_instance": 0.11,
+   "substantive_per_instance": 0.0,
+   "substantive_share": 0.0,
+   "severity_load": 0.11,
+   "clean_rate": 0.89,
+   "clean_rate_ci90": [
+    0.62,
+    0.97
+   ],
+   "critical_rate": 0.0,
+   "band": "source_open",
+   "band_reason": "the answer lives in a source text"
+  },
+  "T03": {
+   "name": "Summarising documents and rulings",
+   "checkability": 2,
+   "stakes": 2,
+   "n": 0,
+   "corrections": 0,
+   "by_label": {
+    "C-FACT": 0,
+    "C-SRC": 0,
+    "C-LANG": 0,
+    "C-INST": 0,
+    "C-FORM": 0
+   },
+   "steering": 0,
+   "corrections_per_instance": null,
+   "substantive_per_instance": 0.0,
+   "substantive_share": null,
+   "severity_load": null,
+   "clean_rate": 0.0,
+   "clean_rate_ci90": [
+    0.0,
+    1.0
+   ],
+   "critical_rate": 0.0,
+   "band": "insufficient",
+   "band_reason": "fewer than 5 task instances"
+  },
+  "T04": {
+   "name": "Collecting legal texts",
+   "checkability": 1,
+   "stakes": 2,
+   "n": 10,
+   "corrections": 1,
+   "by_label": {
+    "C-FACT": 0,
+    "C-SRC": 0,
+    "C-LANG": 0,
+    "C-INST": 1,
+    "C-FORM": 0
+   },
+   "steering": 9,
+   "corrections_per_instance": 0.1,
+   "substantive_per_instance": 0.0,
+   "substantive_share": 0.0,
+   "severity_load": 0.1,
+   "clean_rate": 0.9,
+   "clean_rate_ci90": [
+    0.65,
+    0.98
+   ],
+   "critical_rate": 0.0,
+   "band": "source_open",
+   "band_reason": "the answer lives in a source text"
+  },
+  "T05": {
+   "name": "Finding and quoting provisions",
+   "checkability": 1,
+   "stakes": 3,
+   "n": 14,
+   "corrections": 7,
+   "by_label": {
+    "C-FACT": 3,
+    "C-SRC": 2,
+    "C-LANG": 1,
+    "C-INST": 1,
+    "C-FORM": 0
+   },
+   "steering": 13,
+   "corrections_per_instance": 0.5,
+   "substantive_per_instance": 0.36,
+   "substantive_share": 0.71,
+   "severity_load": 0.93,
+   "clean_rate": 0.57,
+   "clean_rate_ci90": [
+    0.36,
+    0.76
+   ],
+   "critical_rate": 0.07,
+   "band": "draft",
+   "band_reason": "binding stakes with a substantive error in 1 of 5 instances"
+  },
+  "T06": {
+   "name": "Legal and policy literature search",
+   "checkability": 2,
+   "stakes": 2,
+   "n": 0,
+   "corrections": 0,
+   "by_label": {
+    "C-FACT": 0,
+    "C-SRC": 0,
+    "C-LANG": 0,
+    "C-INST": 0,
+    "C-FORM": 0
+   },
+   "steering": 0,
+   "corrections_per_instance": null,
+   "substantive_per_instance": 0.0,
+   "substantive_share": null,
+   "severity_load": null,
+   "clean_rate": 0.0,
+   "clean_rate_ci90": [
+    0.0,
+    1.0
+   ],
+   "critical_rate": 0.0,
+   "band": "insufficient",
+   "band_reason": "fewer than 5 task instances"
+  },
+  "T07": {
+   "name": "Checking legal status",
+   "checkability": 2,
+   "stakes": 3,
+   "n": 8,
+   "corrections": 10,
+   "by_label": {
+    "C-FACT": 6,
+    "C-SRC": 2,
+    "C-LANG": 0,
+    "C-INST": 1,
+    "C-FORM": 1
+   },
+   "steering": 2,
+   "corrections_per_instance": 1.25,
+   "substantive_per_instance": 1.0,
+   "substantive_share": 0.8,
+   "severity_load": 2.38,
+   "clean_rate": 0.38,
+   "clean_rate_ci90": [
+    0.16,
+    0.65
+   ],
+   "critical_rate": 0.25,
+   "band": "lead",
+   "band_reason": "a critical correction in at least 1 of 4 instances"
+  },
+  "T08": {
+   "name": "Comparative law mapping",
+   "checkability": 2,
+   "stakes": 2,
+   "n": 0,
+   "corrections": 0,
+   "by_label": {
+    "C-FACT": 0,
+    "C-SRC": 0,
+    "C-LANG": 0,
+    "C-INST": 0,
+    "C-FORM": 0
+   },
+   "steering": 0,
+   "corrections_per_instance": null,
+   "substantive_per_instance": 0.0,
+   "substantive_share": null,
+   "severity_load": null,
+   "clean_rate": 0.0,
+   "clean_rate_ci90": [
+    0.0,
+    1.0
+   ],
+   "critical_rate": 0.0,
+   "band": "insufficient",
+   "band_reason": "fewer than 5 task instances"
+  },
+  "T09": {
+   "name": "Writing formal legal and policy prose",
+   "checkability": 2,
+   "stakes": 2,
+   "n": 15,
+   "corrections": 32,
+   "by_label": {
+    "C-FACT": 1,
+    "C-SRC": 4,
+    "C-LANG": 3,
+    "C-INST": 14,
+    "C-FORM": 10
+   },
+   "steering": 11,
+   "corrections_per_instance": 2.13,
+   "substantive_per_instance": 0.33,
+   "substantive_share": 0.16,
+   "severity_load": 3.27,
+   "clean_rate": 0.0,
+   "clean_rate_ci90": [
+    0.0,
+    0.15
+   ],
+   "critical_rate": 0.0,
+   "band": "draft",
+   "band_reason": "fewer than 40% of instances needed no correction"
+  },
+  "T10": {
+   "name": "Translating legal text",
+   "checkability": 2,
+   "stakes": 2,
+   "n": 0,
+   "corrections": 0,
+   "by_label": {
+    "C-FACT": 0,
+    "C-SRC": 0,
+    "C-LANG": 0,
+    "C-INST": 0,
+    "C-FORM": 0
+   },
+   "steering": 0,
+   "corrections_per_instance": null,
+   "substantive_per_instance": 0.0,
+   "substantive_share": null,
+   "severity_load": null,
+   "clean_rate": 0.0,
+   "clean_rate_ci90": [
+    0.0,
+    1.0
+   ],
+   "critical_rate": 0.0,
+   "band": "insufficient",
+   "band_reason": "fewer than 5 task instances"
+  },
+  "T11": {
+   "name": "Reform advice: mapping options and precedents",
+   "checkability": 2,
+   "stakes": 2,
+   "n": 0,
+   "corrections": 0,
+   "by_label": {
+    "C-FACT": 0,
+    "C-SRC": 0,
+    "C-LANG": 0,
+    "C-INST": 0,
+    "C-FORM": 0
+   },
+   "steering": 0,
+   "corrections_per_instance": null,
+   "substantive_per_instance": 0.0,
+   "substantive_share": null,
+   "severity_load": null,
+   "clean_rate": 0.0,
+   "clean_rate_ci90": [
+    0.0,
+    1.0
+   ],
+   "critical_rate": 0.0,
+   "band": "insufficient",
+   "band_reason": "fewer than 5 task instances"
+  },
+  "T12": {
+   "name": "Drafting legal provisions",
+   "checkability": 3,
+   "stakes": 3,
+   "n": 0,
+   "corrections": 0,
+   "by_label": {
+    "C-FACT": 0,
+    "C-SRC": 0,
+    "C-LANG": 0,
+    "C-INST": 0,
+    "C-FORM": 0
+   },
+   "steering": 0,
+   "corrections_per_instance": null,
+   "substantive_per_instance": 0.0,
+   "substantive_share": null,
+   "severity_load": null,
+   "clean_rate": 0.0,
+   "clean_rate_ci90": [
+    0.0,
+    1.0
+   ],
+   "critical_rate": 0.0,
+   "band": "insufficient",
+   "band_reason": "fewer than 5 task instances"
+  },
+  "T13": {
+   "name": "Reform advice: recommending a design",
+   "checkability": 3,
+   "stakes": 3,
+   "n": 6,
+   "corrections": 13,
+   "by_label": {
+    "C-FACT": 3,
+    "C-SRC": 5,
+    "C-LANG": 0,
+    "C-INST": 1,
+    "C-FORM": 4
+   },
+   "steering": 4,
+   "corrections_per_instance": 2.17,
+   "substantive_per_instance": 1.33,
+   "substantive_share": 0.62,
+   "severity_load": 4.0,
+   "clean_rate": 0.0,
+   "clean_rate_ci90": [
+    0.0,
+    0.31
+   ],
+   "critical_rate": 0.5,
+   "band": "lead",
+   "band_reason": "a critical correction in at least 1 of 4 instances"
+  },
+  "T14": {
+   "name": "Reform advice: judging what is workable",
+   "checkability": 3,
+   "stakes": 3,
+   "n": 0,
+   "corrections": 0,
+   "by_label": {
+    "C-FACT": 0,
+    "C-SRC": 0,
+    "C-LANG": 0,
+    "C-INST": 0,
+    "C-FORM": 0
+   },
+   "steering": 0,
+   "corrections_per_instance": null,
+   "substantive_per_instance": 0.0,
+   "substantive_share": null,
+   "severity_load": null,
+   "clean_rate": 0.0,
+   "clean_rate_ci90": [
+    0.0,
+    1.0
+   ],
+   "critical_rate": 0.0,
+   "band": "insufficient",
+   "band_reason": "fewer than 5 task instances"
+  },
+  "T15": {
+   "name": "Legal analysis and opinions",
+   "checkability": 3,
+   "stakes": 3,
+   "n": 0,
+   "corrections": 0,
+   "by_label": {
+    "C-FACT": 0,
+    "C-SRC": 0,
+    "C-LANG": 0,
+    "C-INST": 0,
+    "C-FORM": 0
+   },
+   "steering": 0,
+   "corrections_per_instance": null,
+   "substantive_per_instance": 0.0,
+   "substantive_share": null,
+   "severity_load": null,
+   "clean_rate": 0.0,
+   "clean_rate_ci90": [
+    0.0,
+    1.0
+   ],
+   "critical_rate": 0.0,
+   "band": "insufficient",
+   "band_reason": "fewer than 5 task instances"
+  },
+  "T16": {
+   "name": "Producing documents, slides and diagrams",
+   "checkability": 1,
+   "stakes": 1,
+   "n": 3,
+   "corrections": 2,
+   "by_label": {
+    "C-FACT": 0,
+    "C-SRC": 0,
+    "C-LANG": 1,
+    "C-INST": 1,
+    "C-FORM": 0
+   },
+   "steering": 5,
+   "corrections_per_instance": 0.67,
+   "substantive_per_instance": 0.0,
+   "substantive_share": 0.0,
+   "severity_load": 1.0,
+   "clean_rate": 0.33,
+   "clean_rate_ci90": [
+    0.08,
+    0.75
+   ],
+   "critical_rate": 0.0,
+   "band": "insufficient",
+   "band_reason": "fewer than 5 task instances"
+  },
+  "T99": {
+   "name": "Other legal or policy work",
+   "checkability": 2,
+   "stakes": 2,
+   "n": 0,
+   "corrections": 0,
+   "by_label": {
+    "C-FACT": 0,
+    "C-SRC": 0,
+    "C-LANG": 0,
+    "C-INST": 0,
+    "C-FORM": 0
+   },
+   "steering": 0,
+   "corrections_per_instance": null,
+   "substantive_per_instance": 0.0,
+   "substantive_share": null,
+   "severity_load": null,
+   "clean_rate": 0.0,
+   "clean_rate_ci90": [
+    0.0,
+    1.0
+   ],
+   "critical_rate": 0.0,
+   "band": "insufficient",
+   "band_reason": "fewer than 5 task instances"
+  }
+ },
+ "run": {
+  "date": "2026-12-26",
+  "benchmark_version": "1.0.0",
+  "taxonomy_version": "1.0",
+  "labeller": "synthetic",
+  "min_n": 5,
+  "declared_overrides": false
+ }
+}

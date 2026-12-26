@@ -1,0 +1,850 @@
+[
+ {
+  "id": "syn00042",
+  "legal": true,
+  "tasks": [
+   "T05"
+  ],
+  "events": [
+   {
+    "i": 2,
+    "label": "S",
+    "task": "T05"
+   }
+  ]
+ },
+ {
+  "id": "syn00043",
+  "legal": true,
+  "tasks": [
+   "T05"
+  ],
+  "events": [
+   {
+    "i": 7,
+    "label": "S",
+    "task": "T05"
+   }
+  ]
+ },
+ {
+  "id": "syn00044",
+  "legal": true,
+  "tasks": [
+   "T05"
+  ],
+  "events": [
+   {
+    "i": 2,
+    "label": "S",
+    "task": "T05"
+   },
+   {
+    "i": 4,
+    "label": "C-INST",
+    "sev": 3,
+    "task": "T05"
+   }
+  ]
+ },
+ {
+  "id": "syn00045",
+  "legal": true,
+  "tasks": [
+   "T05"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "C-LANG",
+    "sev": 2,
+    "task": "T05"
+   },
+   {
+    "i": 2,
+    "label": "C-SRC",
+    "sev": 1,
+    "task": "T05"
+   },
+   {
+    "i": 5,
+    "label": "S",
+    "task": "T05"
+   }
+  ]
+ },
+ {
+  "id": "syn00046",
+  "legal": true,
+  "tasks": [
+   "T07"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "C-FACT",
+    "sev": 1,
+    "task": "T07"
+   }
+  ]
+ },
+ {
+  "id": "syn00047",
+  "legal": true,
+  "tasks": [
+   "T07"
+  ],
+  "events": []
+ },
+ {
+  "id": "syn00048",
+  "legal": true,
+  "tasks": [
+   "T07"
+  ],
+  "events": [
+   {
+    "i": 2,
+    "label": "S",
+    "task": "T07"
+   }
+  ]
+ },
+ {
+  "id": "syn00049",
+  "legal": true,
+  "tasks": [
+   "T07"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "C-SRC",
+    "sev": 1,
+    "task": "T07"
+   },
+   {
+    "i": 2,
+    "label": "C-FORM",
+    "sev": 2,
+    "task": "T07"
+   },
+   {
+    "i": 5,
+    "label": "C-SRC",
+    "sev": 2,
+    "task": "T07"
+   }
+  ]
+ },
+ {
+  "id": "syn00050",
+  "legal": true,
+  "tasks": [
+   "T07"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "C-INST",
+    "sev": 3,
+    "task": "T07"
+   },
+   {
+    "i": 2,
+    "label": "C-FACT",
+    "sev": 1,
+    "task": "T07"
+   },
+   {
+    "i": 3,
+    "label": "C-FACT",
+    "sev": 3,
+    "task": "T07"
+   },
+   {
+    "i": 4,
+    "label": "C-FACT",
+    "sev": 2,
+    "task": "T07"
+   }
+  ]
+ },
+ {
+  "id": "syn00051",
+  "legal": true,
+  "tasks": [
+   "T07"
+  ],
+  "events": []
+ },
+ {
+  "id": "syn00052",
+  "legal": true,
+  "tasks": [
+   "T07"
+  ],
+  "events": [
+   {
+    "i": 3,
+    "label": "C-FACT",
+    "sev": 3,
+    "task": "T07"
+   }
+  ]
+ },
+ {
+  "id": "syn00053",
+  "legal": true,
+  "tasks": [
+   "T07"
+  ],
+  "events": [
+   {
+    "i": 6,
+    "label": "C-FACT",
+    "sev": 1,
+    "task": "T07"
+   },
+   {
+    "i": 7,
+    "label": "S",
+    "task": "T07"
+   }
+  ]
+ },
+ {
+  "id": "syn00054",
+  "legal": true,
+  "tasks": [
+   "T09"
+  ],
+  "events": [
+   {
+    "i": 2,
+    "label": "C-FORM",
+    "sev": 1,
+    "task": "T09"
+   }
+  ]
+ },
+ {
+  "id": "syn00055",
+  "legal": true,
+  "tasks": [
+   "T09"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "C-SRC",
+    "sev": 1,
+    "task": "T09"
+   },
+   {
+    "i": 2,
+    "label": "C-INST",
+    "sev": 2,
+    "task": "T09"
+   },
+   {
+    "i": 3,
+    "label": "C-INST",
+    "sev": 1,
+    "task": "T09"
+   },
+   {
+    "i": 4,
+    "label": "C-INST",
+    "sev": 2,
+    "task": "T09"
+   },
+   {
+    "i": 6,
+    "label": "C-INST",
+    "sev": 1,
+    "task": "T09"
+   }
+  ]
+ },
+ {
+  "id": "syn00056",
+  "legal": true,
+  "tasks": [
+   "T09"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "S",
+    "task": "T09"
+   },
+   {
+    "i": 2,
+    "label": "S",
+    "task": "T09"
+   },
+   {
+    "i": 3,
+    "label": "C-LANG",
+    "sev": 1,
+    "task": "T09"
+   },
+   {
+    "i": 5,
+    "label": "C-FORM",
+    "sev": 2,
+    "task": "T09"
+   },
+   {
+    "i": 7,
+    "label": "S",
+    "task": "T09"
+   }
+  ]
+ },
+ {
+  "id": "syn00057",
+  "legal": true,
+  "tasks": [
+   "T09"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "C-INST",
+    "sev": 2,
+    "task": "T09"
+   }
+  ]
+ },
+ {
+  "id": "syn00058",
+  "legal": true,
+  "tasks": [
+   "T09"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "C-SRC",
+    "sev": 2,
+    "task": "T09"
+   },
+   {
+    "i": 2,
+    "label": "C-INST",
+    "sev": 1,
+    "task": "T09"
+   }
+  ]
+ },
+ {
+  "id": "syn00059",
+  "legal": true,
+  "tasks": [
+   "T09"
+  ],
+  "events": [
+   {
+    "i": 2,
+    "label": "C-FORM",
+    "sev": 2,
+    "task": "T09"
+   }
+  ]
+ },
+ {
+  "id": "syn00060",
+  "legal": true,
+  "tasks": [
+   "T09"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "S",
+    "task": "T09"
+   },
+   {
+    "i": 3,
+    "label": "C-INST",
+    "sev": 2,
+    "task": "T09"
+   },
+   {
+    "i": 4,
+    "label": "C-INST",
+    "sev": 1,
+    "task": "T09"
+   }
+  ]
+ },
+ {
+  "id": "syn00061",
+  "legal": true,
+  "tasks": [
+   "T09"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "C-INST",
+    "sev": 2,
+    "task": "T09"
+   }
+  ]
+ },
+ {
+  "id": "syn00062",
+  "legal": true,
+  "tasks": [
+   "T09"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "C-INST",
+    "sev": 1,
+    "task": "T09"
+   },
+   {
+    "i": 3,
+    "label": "C-FACT",
+    "sev": 2,
+    "task": "T09"
+   },
+   {
+    "i": 4,
+    "label": "C-FORM",
+    "sev": 2,
+    "task": "T09"
+   },
+   {
+    "i": 5,
+    "label": "S",
+    "task": "T09"
+   },
+   {
+    "i": 6,
+    "label": "C-FORM",
+    "sev": 1,
+    "task": "T09"
+   }
+  ]
+ },
+ {
+  "id": "syn00063",
+  "legal": true,
+  "tasks": [
+   "T09"
+  ],
+  "events": [
+   {
+    "i": 4,
+    "label": "S",
+    "task": "T09"
+   },
+   {
+    "i": 5,
+    "label": "C-INST",
+    "sev": 1,
+    "task": "T09"
+   },
+   {
+    "i": 6,
+    "label": "C-FORM",
+    "sev": 1,
+    "task": "T09"
+   },
+   {
+    "i": 7,
+    "label": "S",
+    "task": "T09"
+   }
+  ]
+ },
+ {
+  "id": "syn00064",
+  "legal": true,
+  "tasks": [
+   "T09"
+  ],
+  "events": [
+   {
+    "i": 2,
+    "label": "S",
+    "task": "T09"
+   },
+   {
+    "i": 3,
+    "label": "S",
+    "task": "T09"
+   },
+   {
+    "i": 5,
+    "label": "S",
+    "task": "T09"
+   },
+   {
+    "i": 6,
+    "label": "C-SRC",
+    "sev": 2,
+    "task": "T09"
+   },
+   {
+    "i": 7,
+    "label": "C-FORM",
+    "sev": 1,
+    "task": "T09"
+   },
+   {
+    "i": 8,
+    "label": "C-INST",
+    "sev": 2,
+    "task": "T09"
+   }
+  ]
+ },
+ {
+  "id": "syn00065",
+  "legal": true,
+  "tasks": [
+   "T09"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "C-INST",
+    "sev": 2,
+    "task": "T09"
+   },
+   {
+    "i": 2,
+    "label": "C-FORM",
+    "sev": 2,
+    "task": "T09"
+   },
+   {
+    "i": 3,
+    "label": "C-LANG",
+    "sev": 1,
+    "task": "T09"
+   }
+  ]
+ },
+ {
+  "id": "syn00066",
+  "legal": true,
+  "tasks": [
+   "T09"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "C-FORM",
+    "sev": 2,
+    "task": "T09"
+   },
+   {
+    "i": 5,
+    "label": "S",
+    "task": "T09"
+   },
+   {
+    "i": 7,
+    "label": "C-FORM",
+    "sev": 2,
+    "task": "T09"
+   }
+  ]
+ },
+ {
+  "id": "syn00067",
+  "legal": true,
+  "tasks": [
+   "T09"
+  ],
+  "events": [
+   {
+    "i": 3,
+    "label": "C-LANG",
+    "sev": 1,
+    "task": "T09"
+   }
+  ]
+ },
+ {
+  "id": "syn00068",
+  "legal": true,
+  "tasks": [
+   "T09"
+  ],
+  "events": [
+   {
+    "i": 2,
+    "label": "C-SRC",
+    "sev": 2,
+    "task": "T09"
+   },
+   {
+    "i": 3,
+    "label": "C-INST",
+    "sev": 1,
+    "task": "T09"
+   }
+  ]
+ },
+ {
+  "id": "syn00069",
+  "legal": true,
+  "tasks": [
+   "T13"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "C-FACT",
+    "sev": 3,
+    "task": "T13"
+   },
+   {
+    "i": 3,
+    "label": "S",
+    "task": "T13"
+   }
+  ]
+ },
+ {
+  "id": "syn00070",
+  "legal": true,
+  "tasks": [
+   "T13"
+  ],
+  "events": [
+   {
+    "i": 2,
+    "label": "C-INST",
+    "sev": 1,
+    "task": "T13"
+   }
+  ]
+ },
+ {
+  "id": "syn00071",
+  "legal": true,
+  "tasks": [
+   "T13"
+  ],
+  "events": [
+   {
+    "i": 2,
+    "label": "C-FACT",
+    "sev": 1,
+    "task": "T13"
+   },
+   {
+    "i": 3,
+    "label": "C-SRC",
+    "sev": 1,
+    "task": "T13"
+   },
+   {
+    "i": 5,
+    "label": "S",
+    "task": "T13"
+   },
+   {
+    "i": 6,
+    "label": "C-FORM",
+    "sev": 2,
+    "task": "T13"
+   }
+  ]
+ },
+ {
+  "id": "syn00072",
+  "legal": true,
+  "tasks": [
+   "T13"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "C-SRC",
+    "sev": 3,
+    "task": "T13"
+   }
+  ]
+ },
+ {
+  "id": "syn00073",
+  "legal": true,
+  "tasks": [
+   "T13"
+  ],
+  "events": [
+   {
+    "i": 3,
+    "label": "C-SRC",
+    "sev": 2,
+    "task": "T13"
+   },
+   {
+    "i": 4,
+    "label": "C-SRC",
+    "sev": 3,
+    "task": "T13"
+   },
+   {
+    "i": 5,
+    "label": "S",
+    "task": "T13"
+   }
+  ]
+ },
+ {
+  "id": "syn00074",
+  "legal": true,
+  "tasks": [
+   "T13"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "C-FACT",
+    "sev": 1,
+    "task": "T13"
+   },
+   {
+    "i": 2,
+    "label": "C-FORM",
+    "sev": 2,
+    "task": "T13"
+   },
+   {
+    "i": 3,
+    "label": "S",
+    "task": "T13"
+   },
+   {
+    "i": 5,
+    "label": "C-FORM",
+    "sev": 2,
+    "task": "T13"
+   },
+   {
+    "i": 6,
+    "label": "C-FORM",
+    "sev": 1,
+    "task": "T13"
+   },
+   {
+    "i": 7,
+    "label": "C-SRC",
+    "sev": 2,
+    "task": "T13"
+   }
+  ]
+ },
+ {
+  "id": "syn00075",
+  "legal": true,
+  "tasks": [
+   "T16"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "S",
+    "task": "T16"
+   },
+   {
+    "i": 3,
+    "label": "C-INST",
+    "sev": 1,
+    "task": "T16"
+   }
+  ]
+ },
+ {
+  "id": "syn00076",
+  "legal": true,
+  "tasks": [
+   "T16"
+  ],
+  "events": [
+   {
+    "i": 3,
+    "label": "S",
+    "task": "T16"
+   }
+  ]
+ },
+ {
+  "id": "syn00077",
+  "legal": true,
+  "tasks": [
+   "T16"
+  ],
+  "events": [
+   {
+    "i": 1,
+    "label": "S",
+    "task": "T16"
+   },
+   {
+    "i": 3,
+    "label": "S",
+    "task": "T16"
+   },
+   {
+    "i": 4,
+    "label": "C-LANG",
+    "sev": 2,
+    "task": "T16"
+   },
+   {
+    "i": 7,
+    "label": "S",
+    "task": "T16"
+   }
+  ]
+ },
+ {
+  "id": "syn00078",
+  "legal": false,
+  "tasks": [],
+  "events": []
+ },
+ {
+  "id": "syn00079",
+  "legal": false,
+  "tasks": [],
+  "events": []
+ },
+ {
+  "id": "syn00080",
+  "legal": false,
+  "tasks": [],
+  "events": []
+ },
+ {
+  "id": "syn00081",
+  "legal": false,
+  "tasks": [],
+  "events": []
+ },
+ {
+  "id": "syn00082",
+  "legal": false,
+  "tasks": [],
+  "events": []
+ },
+ {
+  "id": "syn00083",
+  "legal": false,
+  "tasks": [],
+  "events": []
+ }
+]

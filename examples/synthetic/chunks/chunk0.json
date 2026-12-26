@@ -1,0 +1,1464 @@
+[
+ {
+  "id": "syn00001",
+  "date": "2026-08-13",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   }
+  ]
+ },
+ {
+  "id": "syn00002",
+  "date": "2026-08-02",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   },
+   {
+    "i": 6,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 6)"
+   }
+  ]
+ },
+ {
+  "id": "syn00003",
+  "date": "2026-12-21",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   }
+  ]
+ },
+ {
+  "id": "syn00004",
+  "date": "2026-11-28",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   }
+  ]
+ },
+ {
+  "id": "syn00005",
+  "date": "2026-11-10",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   }
+  ]
+ },
+ {
+  "id": "syn00006",
+  "date": "2026-09-04",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   }
+  ]
+ },
+ {
+  "id": "syn00007",
+  "date": "2026-10-25",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   },
+   {
+    "i": 6,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 6)"
+   }
+  ]
+ },
+ {
+  "id": "syn00008",
+  "date": "2026-11-10",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   }
+  ]
+ },
+ {
+  "id": "syn00009",
+  "date": "2026-11-03",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   }
+  ]
+ },
+ {
+  "id": "syn00010",
+  "date": "2026-07-22",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   }
+  ]
+ },
+ {
+  "id": "syn00011",
+  "date": "2026-10-19",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   },
+   {
+    "i": 6,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 6)"
+   }
+  ]
+ },
+ {
+  "id": "syn00012",
+  "date": "2026-12-19",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   }
+  ]
+ },
+ {
+  "id": "syn00013",
+  "date": "2026-08-25",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   }
+  ]
+ },
+ {
+  "id": "syn00014",
+  "date": "2026-10-03",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   }
+  ]
+ },
+ {
+  "id": "syn00015",
+  "date": "2026-12-14",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   }
+  ]
+ },
+ {
+  "id": "syn00016",
+  "date": "2026-08-22",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   }
+  ]
+ },
+ {
+  "id": "syn00017",
+  "date": "2026-11-11",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   },
+   {
+    "i": 6,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 6)"
+   }
+  ]
+ },
+ {
+  "id": "syn00018",
+  "date": "2026-12-26",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   },
+   {
+    "i": 6,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 6)"
+   },
+   {
+    "i": 7,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 7)"
+   },
+   {
+    "i": 8,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 8)"
+   }
+  ]
+ },
+ {
+  "id": "syn00019",
+  "date": "2026-07-04",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   },
+   {
+    "i": 6,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 6)"
+   }
+  ]
+ },
+ {
+  "id": "syn00020",
+  "date": "2026-08-21",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   }
+  ]
+ },
+ {
+  "id": "syn00021",
+  "date": "2026-10-16",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   }
+  ]
+ },
+ {
+  "id": "syn00022",
+  "date": "2026-11-01",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   }
+  ]
+ },
+ {
+  "id": "syn00023",
+  "date": "2026-07-25",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   },
+   {
+    "i": 6,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 6)"
+   }
+  ]
+ },
+ {
+  "id": "syn00024",
+  "date": "2026-08-18",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   },
+   {
+    "i": 6,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 6)"
+   },
+   {
+    "i": 7,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 7)"
+   },
+   {
+    "i": 8,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 8)"
+   }
+  ]
+ },
+ {
+  "id": "syn00025",
+  "date": "2026-11-16",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   }
+  ]
+ },
+ {
+  "id": "syn00026",
+  "date": "2026-09-07",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   }
+  ]
+ },
+ {
+  "id": "syn00027",
+  "date": "2026-07-08",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   }
+  ]
+ },
+ {
+  "id": "syn00028",
+  "date": "2026-07-16",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   },
+   {
+    "i": 6,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 6)"
+   }
+  ]
+ },
+ {
+  "id": "syn00029",
+  "date": "2026-12-13",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   },
+   {
+    "i": 6,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 6)"
+   },
+   {
+    "i": 7,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 7)"
+   },
+   {
+    "i": 8,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 8)"
+   }
+  ]
+ },
+ {
+  "id": "syn00030",
+  "date": "2026-11-27",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   }
+  ]
+ },
+ {
+  "id": "syn00031",
+  "date": "2026-07-01",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   }
+  ]
+ },
+ {
+  "id": "syn00032",
+  "date": "2026-08-27",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   },
+   {
+    "i": 6,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 6)"
+   },
+   {
+    "i": 7,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 7)"
+   },
+   {
+    "i": 8,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 8)"
+   }
+  ]
+ },
+ {
+  "id": "syn00033",
+  "date": "2026-10-27",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   },
+   {
+    "i": 6,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 6)"
+   }
+  ]
+ },
+ {
+  "id": "syn00034",
+  "date": "2026-07-11",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   },
+   {
+    "i": 6,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 6)"
+   }
+  ]
+ },
+ {
+  "id": "syn00035",
+  "date": "2026-10-18",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   },
+   {
+    "i": 6,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 6)"
+   }
+  ]
+ },
+ {
+  "id": "syn00036",
+  "date": "2026-09-15",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   },
+   {
+    "i": 6,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 6)"
+   },
+   {
+    "i": 7,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 7)"
+   }
+  ]
+ },
+ {
+  "id": "syn00037",
+  "date": "2026-10-05",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   }
+  ]
+ },
+ {
+  "id": "syn00038",
+  "date": "2026-07-25",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   },
+   {
+    "i": 6,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 6)"
+   },
+   {
+    "i": 7,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 7)"
+   },
+   {
+    "i": 8,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 8)"
+   }
+  ]
+ },
+ {
+  "id": "syn00039",
+  "date": "2026-08-22",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   },
+   {
+    "i": 5,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 5)"
+   }
+  ]
+ },
+ {
+  "id": "syn00040",
+  "date": "2026-07-24",
+  "model": "model-b",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   },
+   {
+    "i": 3,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 3)"
+   },
+   {
+    "i": 4,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 4)"
+   }
+  ]
+ },
+ {
+  "id": "syn00041",
+  "date": "2026-07-26",
+  "model": "model-a",
+  "turns": [
+   {
+    "i": 0,
+    "prev": "",
+    "text": "(invented practitioner message 0)"
+   },
+   {
+    "i": 1,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 1)"
+   },
+   {
+    "i": 2,
+    "prev": "(invented AI reply)",
+    "text": "(invented practitioner message 2)"
+   }
+  ]
+ }
+]

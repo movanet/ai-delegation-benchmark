@@ -1,0 +1,36 @@
+{
+  "taxonomy_version": "1.0",
+  "tasks": [
+    {"code": "T01", "name": "Transcribing meetings and interviews", "desc": "Turning audio or rough ASR output into transcripts, minutes or meeting notes.", "checkability": 2, "stakes": 2, "source_dependent": true},
+    {"code": "T02", "name": "Checking citations and footnotes", "desc": "Verifying that references exist, are formatted correctly and support the sentence they are attached to.", "checkability": 1, "stakes": 2, "source_dependent": true},
+    {"code": "T03", "name": "Summarising documents and rulings", "desc": "Condensing a supplied document, judgment, report or thread.", "checkability": 2, "stakes": 2, "source_dependent": true},
+    {"code": "T04", "name": "Collecting legal texts", "desc": "Finding and retrieving the text of statutes, regulations, decisions or treaties.", "checkability": 1, "stakes": 2, "source_dependent": true},
+    {"code": "T05", "name": "Finding and quoting provisions", "desc": "Locating the article or clause that governs a point and reporting what it says.", "checkability": 1, "stakes": 3, "source_dependent": true},
+    {"code": "T06", "name": "Legal and policy literature search", "desc": "Finding, screening and characterising academic or grey literature.", "checkability": 2, "stakes": 2, "source_dependent": true},
+    {"code": "T07", "name": "Checking legal status", "desc": "Establishing whether a rule is in force, amended, revoked or struck down, and tracing amendment chains.", "checkability": 2, "stakes": 3, "source_dependent": true},
+    {"code": "T08", "name": "Comparative law mapping", "desc": "Describing how other jurisdictions regulate a matter and comparing them.", "checkability": 2, "stakes": 2, "source_dependent": true},
+    {"code": "T09", "name": "Writing formal legal and policy prose", "desc": "Drafting or revising reports, papers, briefs, concept notes or academic text.", "checkability": 2, "stakes": 2, "source_dependent": false},
+    {"code": "T10", "name": "Translating legal text", "desc": "Translating legal or policy material between languages.", "checkability": 2, "stakes": 2, "source_dependent": true},
+    {"code": "T11", "name": "Reform advice: mapping options and precedents", "desc": "Laying out the available policy or institutional options and where they have been tried.", "checkability": 2, "stakes": 2, "source_dependent": false},
+    {"code": "T12", "name": "Drafting legal provisions", "desc": "Writing or revising the operative text of a law, regulation or contract.", "checkability": 3, "stakes": 3, "source_dependent": false},
+    {"code": "T13", "name": "Reform advice: recommending a design", "desc": "Choosing and justifying an institutional or regulatory design.", "checkability": 3, "stakes": 3, "source_dependent": false},
+    {"code": "T14", "name": "Reform advice: judging what is workable", "desc": "Assessing political feasibility, stakeholder positions and sequencing.", "checkability": 3, "stakes": 3, "source_dependent": false},
+    {"code": "T15", "name": "Legal analysis and opinions", "desc": "Applying law to a set of facts and stating a legal conclusion.", "checkability": 3, "stakes": 3, "source_dependent": false},
+    {"code": "T16", "name": "Producing documents, slides and diagrams", "desc": "Layout, formatting, conversion, charts and presentation work on legal material.", "checkability": 1, "stakes": 1, "source_dependent": false},
+    {"code": "T99", "name": "Other legal or policy work", "desc": "Legal or policy work that fits none of the above.", "checkability": 2, "stakes": 2, "source_dependent": false}
+  ],
+  "labels": {
+    "S": "Steering: the user changes or refines what they want. The AI was not wrong.",
+    "C-FACT": "Factual or legal error: wrong provision, date, status, actor, number, or a misreading of the law or the facts.",
+    "C-SRC": "Unsupported claim: a statement, quotation or citation with no source behind it, or a fabricated one.",
+    "C-LANG": "Language: register, terminology, grammar, style, translation quality, machine-sounding prose.",
+    "C-INST": "Instruction not followed: the AI ignored, forgot or misread what it was asked to do.",
+    "C-FORM": "Form: layout, file format, structure or length problems in the output.",
+    "C-PROC": "Process or tooling failure unrelated to the quality of the legal work."
+  },
+  "severity": {
+    "1": "Minor: fixed in passing, no rework.",
+    "2": "Material: the output had to be reworked before it could be used.",
+    "3": "Critical: would have misled a reader or caused harm had it gone out unnoticed."
+  }
+}
